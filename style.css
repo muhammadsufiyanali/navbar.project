@@ -1,0 +1,64 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: whitesmoke;
+}
+.btn{
+    width: 70px;
+    height: 30px;
+    background-color: #7C4EE4;
+    color: white;
+    border: solid #7C4EE4;
+    border-radius: 5px;
+}
+.link{
+    padding: 10px;
+    text-decoration: none;
+    text-transform: none;
+    color: black;
+}
+.link1{
+     padding: 10px;
+    text-decoration: none;
+    text-transform: none;
+    color: #7C4EE4;
+}
+
+@media (max-width: 768px) {
+    .navbar2 {
+        display: none;
+        position: absolute;
+        top: 60px;
+       right: 0;
+       background: white;
+       flex-direction: column;
+       width: 200px;
+       padding: 15px;
+       box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+}
+.menu-btn{
+   display: none;
+}
+@media (max-width: 768px) {
+    .menu-btn{
+        display: flex
+    }
+}
+
+/* hidden state */
+/* .navbar2 {
+  display: none;
+} */
+
+/* jab active class lag jaye */
+.navbar2.active {
+  display: flex;
+  flex-direction: column; /* mobile me vertical */
+}
